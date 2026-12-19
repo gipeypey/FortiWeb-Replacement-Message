@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Page Blocked</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0e16;--card:#121926;--line:#242e42;--ink:#e9edf7;--soft:#98a3b8;--red:#ee0000;--coral:#ff4d4a;--mono:"JetBrains Mono",Consolas,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:linear-gradient(#151c2a 1px,transparent 1px) 0 0/72px 72px,linear-gradient(90deg,#151c2a 1px,transparent 1px) 0 0/72px 72px,var(--bg);color:var(--ink);font:17px/1.5 Figtree,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+header{padding:24px 5vw}
+.mark{display:inline-block;padding:9px 20px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--soft);font:600 17px/1.5 var(--mono);letter-spacing:.1em}
+main{flex:1;display:flex;align-items:center;justify-content:center;gap:72px;padding:16px 5vw 64px}
+svg{flex:0 1 400px;min-width:0;max-height:70vh}
+.card{flex:0 1 440px;min-width:0;padding:36px;border:1px solid var(--line);border-top-color:var(--red);border-radius:8px;background:var(--card)}
+.eyebrow{margin:0 0 12px;color:var(--coral);font:600 15px/1.4 var(--mono);letter-spacing:.1em}
+h1{margin:0;font-size:32px;line-height:1.12;letter-spacing:-.02em}
+.lead{margin:10px 0 0;color:var(--soft)}
+dl{margin:24px 0 0}
+dl div{display:flex;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+dt{flex:0 0 96px;color:var(--soft)}
+dd{flex:1;min-width:0;margin:0;font:500 15px/1.6 var(--mono);overflow-wrap:anywhere}
+@media(max-width:860px){svg{display:none}}
+@media(max-width:480px){header{padding:16px}main{align-items:flex-start;padding:8px 16px 32px}.card{padding:26px 20px}h1{font-size:28px}}
+@media(prefers-reduced-motion:no-preference){.sweep{transform-origin:200px 210px;animation:s 14s linear infinite}@keyframes s{to{transform:rotate(360deg)}}}
+.stock{background:url(%%IMAGE:logo_v2_fnet%%)}
+</style>
+</head>
+<body>
+<header><span class="mark">[ BERCALAB ]</span></header>
+<main>
+<svg viewBox="0 0 400 420" aria-hidden="true">
+<g fill="none" stroke="#ee0000" opacity=".38"><circle cx="200" cy="210" r="65"/><circle cx="200" cy="210" r="130"/><circle cx="200" cy="210" r="195"/><path d="M5 210h390M200 15v390"/></g>
+<path class="sweep" fill="#ee0000" opacity=".16" d="M200 210l138-138a195 195 0 0 1 57 138z"/>
+<g fill="#0b111c"><path d="M75 310l125 62 125-62v14l-125 62-125-62z"/></g><path fill="#101726" stroke="#33405c" d="M200 248l125 62-125 62-125-62z"/>
+<path fill="#0b111c" d="M75 238l125 62 125-62v14l-125 62-125-62z"/><path fill="#162032" stroke="#33405c" d="M200 176l125 62-125 62-125-62z"/>
+<path fill="#0b111c" d="M75 166l125 62 125-62v14l-125 62-125-62z"/><path fill="#1f2a42" stroke="#ee0000" stroke-width="2" d="M200 104l125 62-125 62-125-62z"/><path fill="none" stroke="#a8434a" d="M200 129l75 37-75 37-75-37z"/>
+<path stroke="#ee0000" stroke-width="2" stroke-dasharray="5 4" d="M200 100v210"/>
+<g fill="#ee0000"><circle cx="200" cy="166" r="5"/><circle cx="200" cy="238" r="5"/><circle cx="200" cy="310" r="5"/><path d="M200 32l31 11v25c0 17-13 28-31 35-18-7-31-18-31-35V43z"/></g>
+<path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M189 55l22 22M211 55l-22 22"/>
+</svg>
+<section class="card">
+<p class="eyebrow">// REQUEST BLOCKED</p>
+<h1>Web Page Blocked</h1>
+<p class="lead">The page cannot be displayed. Please contact the administrator for additional information.</p>
+<dl>
+<div><dt>URL</dt><dd>%%URL%%</dd></div>
+<div><dt>Client IP</dt><dd>%%SOURCE_IP%%</dd></div>
+<div><dt>Attack ID</dt><dd>%%EVENT_ID%%</dd></div>
+<div><dt>Message ID</dt><dd>%%MSG_ID%%</dd></div>
+</dl>
+</section>
+</main>
+</body>
+</html>
